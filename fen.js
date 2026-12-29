@@ -7,7 +7,7 @@ const G={"via": "<svg viewBox=\"0 -960 960 960\" fill=\"currentColor\"><path d=\
 const T={via:['Bloqueo de carretera','#e8590c',G.via],hua:['Huaico o deslizamiento','#a0622d',G.hua],inu:['Inundación o desborde','#1c7ed6',G.inu],pue:['Puente o vía colapsada','#d6336c',G.pue],llu:['Lluvias intensas','#7048e8',G.llu],otr:['Otro','#5c6b7a',G.otr]};
 const S={i:['Interrumpido','#d92d20','×'],r:['Restringido','#b54708','!'],s:['Superado','#067647','✓']};
 const FILE='fen.json',RAW='https://raw.githubusercontent.com/'+GH.repo+'/',API='https://api.github.com/repos/'+GH.repo+'/';
-const SUTRAN='https://www.gob.pe/institucion/sutran/campa%C3%B1as/95494-mapa-interactivo-de-alertas';
+const SUTRAN='https://alertasviales.sutran.gob.pe/';
 const DEPS=['AMAZONAS','ANCASH','APURIMAC','AREQUIPA','AYACUCHO','CAJAMARCA','CALLAO','CUSCO','HUANCAVELICA','HUANUCO','ICA','JUNIN','LA LIBERTAD','LAMBAYEQUE','LIMA','LORETO','MADRE DE DIOS','MOQUEGUA','PASCO','PIURA','PUNO','SAN MARTIN','TACNA','TUMBES','UCAYALI'];
 const st=document.createElement('style');st.textContent=`
 .fov{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}.fov>div{position:absolute;left:0;top:0;pointer-events:auto;will-change:transform}

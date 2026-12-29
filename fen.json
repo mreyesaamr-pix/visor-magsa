@@ -11,18 +11,22 @@
    "prov": "AYABACA",
    "dep": "PIURA",
    "la": -4.55083,
-   "lo": -80.07656,
+   "lo": -80.09193,
    "ap": true,
    "f": "2026-12-08T02:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
      "n": "Lluvias inundan el centro de Piura y destruyen puente Quiroz en la frontera con Ecuador (Canal N)",
      "u": "https://canaln.pe/actualidad/lluvias-inundan-centro-piura-y-destruyen-puente-quiroz-frontera-ecuador-n496744"
     },
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    },
+    {
+     "n": "Sutran: Hay 25 vías con tránsito interrumpido y 10 con paso restringido (El Búho, 28 dic)",
+     "u": "https://elbuho.pe/2026/12/sutran-hay-25-vias-con-transito-interrumpido-y-10-con-paso-restringido-como-efecto-del-fenomeno-de-el-nino/"
     }
    ],
    "fotos": []
@@ -32,7 +36,7 @@
    "k": "pue",
    "s": "i",
    "t": "Pérdida total de plataforma",
-   "desc": "Pérdida total de plataforma. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Pérdida total de la plataforma de la vía. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-1NL km 1054",
    "dist": "TAMBO GRANDE",
    "prov": "PIURA",
@@ -41,11 +45,11 @@
    "lo": -80.342,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -53,26 +57,30 @@
   {
    "id": "s03",
    "k": "via",
-   "s": "r",
-   "t": "Cierre preventivo en el badén Querpón",
-   "desc": "Las lluvias superaron la capacidad de las alcantarillas del badén Querpón. Tránsito restringido de forma preventiva.",
-   "via": "PE-1NJ km 139",
+   "s": "i",
+   "t": "Cierre en el badén Querpón por aumento de caudal",
+   "desc": "Se cerró el 25 de diciembre, reabrió el 26 y volvió a figurar cerrado por aumento del caudal según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-1N km 132",
    "dist": "OLMOS",
    "prov": "LAMBAYEQUE",
    "dep": "LAMBAYEQUE",
-   "la": -5.93,
-   "lo": -79.86,
+   "la": -5.69758,
+   "lo": -79.88097,
    "ap": true,
-   "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
+    {
+     "n": "Lambayeque: se reabre tránsito vehicular en badén Querpón (Andina, 26 dic)",
+     "u": "https://andina.pe/agencia/noticia-lambayeque-se-reabre-transito-vehicular-baden-querpon-del-tramo-olmospiura-1105129.aspx"
+    },
     {
      "n": "Lluvias en Lambayeque obligan a suspender el tránsito en un tramo de la carretera Olmos–Piura (Infobae)",
      "u": "https://infobae.com/peru/2026/12/26/lluvias-en-lambayeque-obligan-a-suspender-el-transito-en-un-tramo-de-la-carretera-olmospiura"
     },
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -82,7 +90,7 @@
    "k": "inu",
    "s": "r",
    "t": "Desborde y activación de quebrada",
-   "desc": "Desborde y activación de quebrada. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Desborde de río. Tránsito restringido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-1NR km 27+640 a 30",
    "dist": "CHULUCANAS",
    "prov": "MORROPON",
@@ -91,11 +99,11 @@
    "lo": -80.161,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -105,7 +113,7 @@
    "k": "hua",
    "s": "r",
    "t": "Deslizamiento sobre la vía",
-   "desc": "Deslizamiento sobre la vía. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Deslizamiento sobre la vía. Tránsito restringido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-02A km 85+900 a 86",
    "dist": "CANCHAQUE",
    "prov": "HUANCABAMBA",
@@ -114,11 +122,11 @@
    "lo": -79.60638,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -128,7 +136,7 @@
    "k": "pue",
    "s": "r",
    "t": "Pérdida de plataforma en varios sectores",
-   "desc": "Pérdida de plataforma en varios sectores. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Pérdida de plataforma en varios sectores. La vía seguía restringida según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-12A",
    "dist": "PAROBAMBA",
    "prov": "POMABAMBA",
@@ -137,11 +145,11 @@
    "lo": -77.43,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Sutran: Hay 25 vías con tránsito interrumpido y 10 con paso restringido (El Búho, 28 dic)",
+     "u": "https://elbuho.pe/2026/12/sutran-hay-25-vias-con-transito-interrumpido-y-10-con-paso-restringido-como-efecto-del-fenomeno-de-el-nino/"
     }
    ],
    "fotos": []
@@ -151,7 +159,7 @@
    "k": "hua",
    "s": "i",
    "t": "Derrumbes en la vía",
-   "desc": "Derrumbes en la vía. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Derrumbe en el km 168, con tránsito interrumpido. En el distrito también se reportó erosión de la plataforma, con paso restringido. Datos del reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-5NA km 168+140",
    "dist": "CODO DEL POZUZO",
    "prov": "PUERTO INCA",
@@ -160,11 +168,11 @@
    "lo": -75.46,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -174,7 +182,7 @@
    "k": "hua",
    "s": "r",
    "t": "Huaico en la vía",
-   "desc": "Huaico en la vía. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Huaico sobre la vía. Tránsito restringido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-22B km 79",
    "dist": "SAN RAMON",
    "prov": "CHANCHAMAYO",
@@ -183,11 +191,11 @@
    "lo": -75.34342,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -195,9 +203,9 @@
   {
    "id": "s09",
    "k": "hua",
-   "s": "i",
+   "s": "r",
    "t": "Huaico y deslizamiento de lodo y piedras",
-   "desc": "Huaico y deslizamiento de lodo y piedras. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Huaico y deslizamiento de lodo y piedras. Pasó de interrumpido a restringido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-34B km 250",
    "dist": "OLLACHEA",
    "prov": "CARABAYA",
@@ -206,11 +214,11 @@
    "lo": -70.47,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -220,7 +228,7 @@
    "k": "hua",
    "s": "i",
    "t": "Derrumbes en Quebrada Honda",
-   "desc": "Derrumbes en Quebrada Honda. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Derrumbes entre los km 722 y 742. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre. El MTC indicó una ruta alterna por Nazca, Urcos y Patahuasi.",
    "via": "PE-1S km 722 a 742",
    "dist": "ATICO",
    "prov": "CARAVELI",
@@ -229,34 +237,42 @@
    "lo": -73.60834,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    },
+    {
+     "n": "Ruta alterna entre Lima y Arequipa tras huaicos en la Panamericana Sur (Infobae, 28 dic)",
+     "u": "https://infobae.com/peru/2026/12/28/esta-es-la-ruta-alterna-entre-lima-y-arequipa-tras-huaicos-por-el-fenomeno-el-nino-que-han-afectado-la-panamericana-sur"
     }
    ],
    "fotos": []
   },
   {
    "id": "s11",
-   "k": "hua",
+   "k": "pue",
    "s": "i",
-   "t": "Derrumbes en la vía",
-   "desc": "Derrumbes en la vía. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "t": "Pérdida de la plataforma en La Planchada",
+   "desc": "En los km 763 y 765+900 se perdió la plataforma asfáltica. El tramo Atico–Ocoña permanecerá cerrado 15 días y el MTC instalará un puente modular (informado el 28 de diciembre). Ruta alterna: Nazca, Urcos y Patahuasi.",
    "via": "PE-1S km 763 a 771",
    "dist": "OCOÑA",
    "prov": "CAMANA",
    "dep": "AREQUIPA",
-   "la": -16.32835,
-   "lo": -73.27538,
+   "la": -16.406,
+   "lo": -73.222,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    },
+    {
+     "n": "Ruta alterna entre Lima y Arequipa tras huaicos en la Panamericana Sur (Infobae, 28 dic)",
+     "u": "https://infobae.com/peru/2026/12/28/esta-es-la-ruta-alterna-entre-lima-y-arequipa-tras-huaicos-por-el-fenomeno-el-nino-que-han-afectado-la-panamericana-sur"
     }
    ],
    "fotos": []
@@ -266,7 +282,7 @@
    "k": "hua",
    "s": "i",
    "t": "Huaico en la vía",
-   "desc": "Huaico en la vía. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Huaico sobre la vía. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-1S km 782",
    "dist": "OCOÑA",
    "prov": "CAMANA",
@@ -275,11 +291,15 @@
    "lo": -73.10966,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    },
+    {
+     "n": "Ruta alterna entre Lima y Arequipa tras huaicos en la Panamericana Sur (Infobae, 28 dic)",
+     "u": "https://infobae.com/peru/2026/12/28/esta-es-la-ruta-alterna-entre-lima-y-arequipa-tras-huaicos-por-el-fenomeno-el-nino-que-han-afectado-la-panamericana-sur"
     }
    ],
    "fotos": []
@@ -289,7 +309,7 @@
    "k": "hua",
    "s": "r",
    "t": "Activación de quebradas",
-   "desc": "Activación de quebradas. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Quebrada activada. Tránsito restringido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-1S km 809",
    "dist": "MARISCAL CACERES",
    "prov": "CAMANA",
@@ -298,11 +318,11 @@
    "lo": -72.86141,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
     }
    ],
    "fotos": []
@@ -312,7 +332,7 @@
    "k": "hua",
    "s": "r",
    "t": "Caída de rocas",
-   "desc": "Caída de rocas. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Caída de rocas. La vía seguía restringida según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-1S km 1032",
    "dist": "COCACHACRA",
    "prov": "ISLAY",
@@ -321,11 +341,11 @@
    "lo": -71.77,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Sutran: Hay 25 vías con tránsito interrumpido y 10 con paso restringido (El Búho, 28 dic)",
+     "u": "https://elbuho.pe/2026/12/sutran-hay-25-vias-con-transito-interrumpido-y-10-con-paso-restringido-como-efecto-del-fenomeno-de-el-nino/"
     }
    ],
    "fotos": []
@@ -335,7 +355,7 @@
    "k": "hua",
    "s": "r",
    "t": "Deslizamiento de lodo",
-   "desc": "Deslizamiento de lodo. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "desc": "Huaico y deslizamiento de lodo. Tránsito restringido según el reporte de SUTRAN del 28 de diciembre.",
    "via": "PE-1SD km 224",
    "dist": "PACOCHA",
    "prov": "ILO",
@@ -344,15 +364,364 @@
    "lo": -71.33691,
    "ap": true,
    "f": "2026-12-26T00:00",
-   "act": "2026-12-26T12:00:00Z",
+   "act": "2026-12-29T16:40:00Z",
    "links": [
     {
-     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
-     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s30",
+   "k": "pue",
+   "s": "i",
+   "t": "Colapso del puente Pariñas",
+   "desc": "La crecida de la quebrada Pariñas destruyó la plataforma del puente y dejó un forado. Tránsito suspendido por completo entre Talara y El Alto; la Policía pide evitar la zona. No se ha informado ruta alterna ni fecha de reapertura.",
+   "via": "Panamericana Norte km 79 aprox.",
+   "dist": "PARIÑAS",
+   "prov": "TALARA",
+   "dep": "PIURA",
+   "la": -4.53352,
+   "lo": -81.20622,
+   "ap": true,
+   "f": "2026-12-29T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Lluvias en Piura: crecida de quebrada provoca el colapso de estructura del puente Pariñas (Andina)",
+     "u": "https://andina.pe/agencia/noticia-piura-crecida-quebrada-tras-lluvias-intensas-arrasa-estructura-del-puente-parinas-1105433.aspx"
+    },
+    {
+     "n": "Panamericana Norte cortada en Talara por crecida de la quebrada Pariñas (La Lupa)",
+     "u": "https://lalupa.pe/peru/panamericana-norte-cortada-talara-quebrada-parinas-129549"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s16",
+   "k": "inu",
+   "s": "i",
+   "t": "Quebradas activadas en la vía Paimas–Ayabaca",
+   "desc": "Activación de quebradas en los km 5, 7 y 15. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-1NT km 5, 7 y 15",
+   "dist": "PAIMAS",
+   "prov": "AYABACA",
+   "dep": "PIURA",
+   "la": -4.63,
+   "lo": -79.9,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s17",
+   "k": "inu",
+   "s": "i",
+   "t": "Desborde de los ríos Carrasquillo y Serrán",
+   "desc": "Se desbordaron los ríos Carrasquillo y Serrán y aumentó el caudal del Río Seco. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre. El punto es referencial dentro del distrito.",
+   "via": "",
+   "dist": "MORROPON",
+   "prov": "MORROPON",
+   "dep": "PIURA",
+   "la": -5.18667,
+   "lo": -79.9695,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s18",
+   "k": "inu",
+   "s": "i",
+   "t": "Quebrada Juana Ríos activada",
+   "desc": "Activación de la quebrada Juana Ríos. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-06A km 63",
+   "dist": "CHONGOYAPE",
+   "prov": "CHICLAYO",
+   "dep": "LAMBAYEQUE",
+   "la": -6.64369,
+   "lo": -79.40331,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s19",
+   "k": "hua",
+   "s": "i",
+   "t": "Caída de rocas en la vía Chongoyape–Llama",
+   "desc": "Caída de rocas. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-06A km 91",
+   "dist": "LLAMA",
+   "prov": "CHOTA",
+   "dep": "CAJAMARCA",
+   "la": -6.59166,
+   "lo": -79.24044,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s20",
+   "k": "inu",
+   "s": "i",
+   "t": "Quebrada activada en el km 21 de la PE-16",
+   "desc": "Activación de quebrada. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-16 km 21",
+   "dist": "PARAMONGA",
+   "prov": "BARRANCA",
+   "dep": "LIMA",
+   "la": -10.54356,
+   "lo": -77.74508,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s21",
+   "k": "inu",
+   "s": "i",
+   "t": "Quebrada activada en el km 40 de la PE-16",
+   "desc": "Activación de quebrada. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-16 km 40",
+   "dist": "PARAMONGA",
+   "prov": "BARRANCA",
+   "dep": "LIMA",
+   "la": -10.44656,
+   "lo": -77.72344,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s22",
+   "k": "pue",
+   "s": "i",
+   "t": "Colapso del puente Crisnejas",
+   "desc": "Puente colapsado. La vía está cortada desde el 5 de diciembre y seguía así según el reporte de SUTRAN del 28 de diciembre. El punto es referencial dentro del distrito.",
+   "via": "PE-12A km 305+320",
+   "dist": "CHOLON",
+   "prov": "MARAÑON",
+   "dep": "HUANUCO",
+   "la": -8.55,
+   "lo": -76.75,
+   "ap": true,
+   "f": "2026-12-05T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s23",
+   "k": "pue",
+   "s": "i",
+   "t": "Pérdida de plataforma y derrumbes",
+   "desc": "La vía está cortada desde el 5 de diciembre y seguía así según el reporte de SUTRAN del 28 de diciembre. El punto es referencial dentro del distrito.",
+   "via": "PE-12A km 309",
+   "dist": "UCHIZA",
+   "prov": "TOCACHE",
+   "dep": "SAN MARTIN",
+   "la": -8.46,
+   "lo": -76.46,
+   "ap": true,
+   "f": "2026-12-05T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s24",
+   "k": "pue",
+   "s": "i",
+   "t": "Colapso de puente en Atiquipa",
+   "desc": "Colapsó el puente del km 613 y el del km 614 presenta deterioro. Tránsito interrumpido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-1S km 613 y 614",
+   "dist": "ATIQUIPA",
+   "prov": "CARAVELI",
+   "dep": "AREQUIPA",
+   "la": -15.827,
+   "lo": -74.31,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s25",
+   "k": "hua",
+   "s": "r",
+   "t": "Deslizamiento de lodo y piedras",
+   "desc": "Tránsito restringido según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "PE-5N km 441",
+   "dist": "PADRE ABAD",
+   "prov": "PADRE ABAD",
+   "dep": "UCAYALI",
+   "la": -9.02874,
+   "lo": -75.59646,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s26",
+   "k": "hua",
+   "s": "r",
+   "t": "Deslizamiento en Huarmaca",
+   "desc": "Tránsito restringido según el reporte de SUTRAN del 28 de diciembre. El reporte no indica la vía ni el kilómetro. El punto es referencial dentro del distrito.",
+   "via": "",
+   "dist": "HUARMACA",
+   "prov": "HUANCABAMBA",
+   "dep": "PIURA",
+   "la": -5.56776,
+   "lo": -79.52398,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s27",
+   "k": "pue",
+   "s": "r",
+   "t": "Erosión del asfalto en Ite",
+   "desc": "Circulación con restricciones según el reporte de SUTRAN del 28 de diciembre.",
+   "via": "Vía Costanera km 99",
+   "dist": "ITE",
+   "prov": "JORGE BASADRE",
+   "dep": "TACNA",
+   "la": -17.86659,
+   "lo": -70.96171,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Carreteras cerradas en Perú: vías afectadas según SUTRAN, 28 dic, 10:25 a. m. (redBus)",
+     "u": "https://blog.redbus.pe/noticias/carreteras-cerradas-en-peru-conoce-las-vias-afectadas"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s28",
+   "k": "hua",
+   "s": "r",
+   "t": "Huaico en San Mateo",
+   "desc": "Huaico en la Carretera Central. Vía rehabilitada parcialmente, con paso por un carril, según la información del 28 de diciembre.",
+   "via": "Carretera Central km 96",
+   "dist": "SAN MATEO",
+   "prov": "HUAROCHIRI",
+   "dep": "LIMA",
+   "la": -11.75843,
+   "lo": -76.29995,
+   "ap": true,
+   "f": "2026-12-28T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Sutran: Hay 25 vías con tránsito interrumpido y 10 con paso restringido (El Búho, 28 dic)",
+     "u": "https://elbuho.pe/2026/12/sutran-hay-25-vias-con-transito-interrumpido-y-10-con-paso-restringido-como-efecto-del-fenomeno-de-el-nino/"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s29",
+   "k": "hua",
+   "s": "r",
+   "t": "Huaico en Tihuni, San Gabán",
+   "desc": "Huaico con 79 fallecidos reportados. La Interoceánica reabrió el 27 de diciembre tras cinco días, con paso solo de 6:00 a. m. a 6:00 p. m. Confirma el horario antes de viajar. El punto es referencial dentro del distrito.",
+   "via": "Interoceánica Sur",
+   "dist": "SAN GABAN",
+   "prov": "CARABAYA",
+   "dep": "PUNO",
+   "la": -13.44,
+   "lo": -70.4,
+   "ap": true,
+   "f": "2026-12-27T00:00",
+   "act": "2026-12-29T16:40:00Z",
+   "links": [
+    {
+     "n": "Puno: Reabren el tránsito en el sector de Tihuni tras cinco días de bloqueo por huaico (Correo)",
+     "u": "https://diariocorreo.pe/edicion/puno/puno-reabren-el-transito-en-el-sector-de-tihuni-tras-cinco-dias-de-bloqueo-por-huaico-noticia/"
     }
    ],
    "fotos": []
   }
  ],
- "updated": "2026-12-29T16:00:00Z"
+ "updated": "2026-12-29T16:40:00Z"
 }
