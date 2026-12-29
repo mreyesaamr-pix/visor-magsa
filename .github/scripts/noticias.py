@@ -33,6 +33,8 @@ def origen(t):
     x = re.sub(r'[^A-Za-z0-9]+', ' ', sin(t)).strip()
     if AFUERA.search(x.lower()) and not re.search(r'\bperu', x.lower()):
         return None
+    x = re.sub(r'\bB ?A ?P (\w+)|San Ignacio de Sabaneta', ' ', x)  # buques y homónimos de fuera
+
     def pos(k):  # el nombre propio debe empezar con mayúscula
         return next((m.start() for m in re.finditer(r'\b' + k + r'\b', x.lower()) if x[m.start()].isupper() or x[m.start()].isdigit()), -1)
     dep = {v: pos(k) for k, v in DEPS.items() if pos(k) >= 0}
@@ -53,7 +55,7 @@ def origen(t):
     return ('', min(dep, key=dep.get)) if dep else None
 
 
-def norte(items, top=60):
+def norte(items, top=100):
     out = []
     for n in items:
         o = origen(n['t'])

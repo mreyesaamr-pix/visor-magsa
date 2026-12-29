@@ -168,7 +168,7 @@ tr.qd td{opacity:.75}.qdt{color:#16a34a;font-weight:600}:root[data-theme="dark"]
  var get=function(u){return fetch(u+'?v='+V,{credentials:'same-origin'}).then(function(r){if(!r.ok)throw new Error(u+' '+r.status);return r.json()})};
  var t=setTimeout(function(){msg('Cargando datos… (conexión lenta)')},6000);
  Promise.all([get('data/bd.json'),get('data/cpp.json'),js('https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js',1).catch(function(){})])
- .then(function(r){window.__BD=r[0];window.__CPP=r[1];msg('Preparando el mapa…');return js('app.js?v='+V)}).then(function(){return js('fen.js?v='+V+'d').catch(function(){})})
+ .then(function(r){window.__BD=r[0];window.__CPP=r[1];msg('Preparando el mapa…');return js('app.js?v='+V)}).then(function(){return js('fen.js?v='+V+'e').catch(function(){})})
  .catch(function(e){clearTimeout(t);var b=document.getElementById('boot');if(b)b.innerHTML='<p style="margin:0 16px;text-align:center">No se pudieron cargar los datos. Revisa tu conexión.</p><button onclick="location.reload()" style="padding:8px 16px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:inherit;cursor:pointer">Reintentar</button>';console.error(e)})
  .then(function(){clearTimeout(t)});
 })();
