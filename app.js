@@ -56,7 +56,10 @@ class MapV{
   snapshot(){return new Promise(res=>{try{this.draw();this.cv.toBlob(b=>res(b),'image/png')}catch(e){res(null)}})}
   setCov(rr,def){const m=new Map(def.o);this.cov=[];for(const r of rr){if(typeof r.la!=='number'||typeof r.lo!=='number'||!isFinite(r.la)||!isFinite(r.lo))continue;const k=def.f(r);this.cov.push({r,x:wx(r.lo),y:wy(r.la),k,col:m.get(k)||GR})}this.req()}
   pr(){return cl(2.4+(this.z-6)*.9,3,9)}
-  hit(x,y){if(!(this.cov&&this.covOn)||!this.onhit)return;const b=this.cv.getBoundingClientRect(),W=256*2**this.z,ox=this.cx*W-this.w/2,oy=this.cy*W-this.h/2,px=x-b.left,py=y-b.top;let best=null,bd=Math.max(10,this.pr()+5);for(const p of this.cov){if(this.hid.has(p.k))continue;const d=Math.hypot(p.x*W-ox-px,p.y*W-oy-py);if(d<bd){bd=d;best=p}}if(best)this.onhit(best.r)}
+  project(la,lo){const W=256*2**this.z;return{x:(wx(lo)-this.cx)*W+this.w/2,y:(wy(la)-this.cy)*W+this.h/2}}
+  unproject(x,y){const W=256*2**this.z;return[Math.atan(Math.sinh(Math.PI*(1-2*(this.cy+(y-this.h/2)/W))))*180/Math.PI,(this.cx+(x-this.w/2)/W)*360-180]}
+  zoom(){return this.z}
+  hit(x,y){if(this.ontap){const b=this.cv.getBoundingClientRect();if(this.ontap(...this.unproject(x-b.left,y-b.top)))return}if(!(this.cov&&this.covOn)||!this.onhit)return;const b=this.cv.getBoundingClientRect(),W=256*2**this.z,ox=this.cx*W-this.w/2,oy=this.cy*W-this.h/2,px=x-b.left,py=y-b.top;let best=null,bd=Math.max(10,this.pr()+5);for(const p of this.cov){if(this.hid.has(p.k))continue;const d=Math.hypot(p.x*W-ox-px,p.y*W-oy-py);if(d<bd){bd=d;best=p}}if(best)this.onhit(best.r)}
   fitPts(now){if(!this.cov||!this.cov.length){if(now){this.fit();this.draw()}return}this.size();let x0=1,x1=0,y0=1,y1=0;for(const p of this.cov){if(p.x<x0)x0=p.x;if(p.x>x1)x1=p.x;if(p.y<y0)y0=p.y;if(p.y>y1)y1=p.y}
    const dx=Math.max(x1-x0,1e-5),dy=Math.max(y1-y0,1e-5),z=cl(Math.log2(Math.min((this.w||800)*.8/dx,(this.h||600)*.8/dy)/256),3.5,14),cx=(x0+x1)/2,cy=(y0+y1)/2;
    if(now){this.cx=cx;this.cy=cy;this.z=z;this.draw()}else this.fly(Math.atan(Math.sinh(Math.PI*(1-2*cy)))*180/Math.PI,cx*360-180,z)}
@@ -76,7 +79,7 @@ class MapV{
   if(this.cov&&this.covOn){const pr=this.pr();c.lineWidth=1;c.strokeStyle='rgba(255,255,255,.9)';for(const p of this.cov){if(this.hid.has(p.k))continue;const px=p.x*W-ox,py=p.y*W-oy;if(px<-10||px>w+10||py<-10||py>h+10)continue;c.beginPath();c.arc(px,py,pr,0,7);c.fillStyle=p.col;c.fill();c.stroke()}}
 if(this.sel){const px=this.sel[1]*W-ox,py=this.sel[0]*W-oy;c.beginPath();c.arc(px,py,16,0,7);c.fillStyle='rgba(22,163,74,.2)';c.fill();c.save();c.translate(px,py-8);c.shadowColor='rgba(0,0,0,.25)';c.shadowBlur=2.5;c.shadowOffsetY=1;c.beginPath();c.moveTo(0,0);c.bezierCurveTo(-3.5,-9,-5.5,-8.5,-9.6,-14);c.arc(0,-22,12.5,2.447,6.977,false);c.bezierCurveTo(5.5,-8.5,3.5,-9,0,0);c.closePath();c.fillStyle='#E84337';c.fill();c.shadowColor='transparent';c.lineWidth=1;c.strokeStyle='#C5382E';c.stroke();c.beginPath();c.arc(0,-22,5,0,7);c.fillStyle='#B81616';c.fill();c.restore()}
   if(this.me){const px=wx(this.me[1])*W-ox,py=wy(this.me[0])*W-oy;c.beginPath();c.arc(px,py,16,0,7);c.fillStyle='rgba(26,115,232,.22)';c.fill();c.beginPath();c.arc(px,py,7,0,7);c.fillStyle='#1a73e8';c.fill();c.lineWidth=3;c.strokeStyle='#fff';c.stroke()}
-c.textAlign='right';c.font='10px system-ui';c.fillStyle=st.getPropertyValue('--mu');c.fillText(MT.on()?'© MapTiler © OpenStreetMap contributors':'Mapa © Esri, HERE, Garmin, OpenStreetMap contributors',w-8,h-8)}
+c.textAlign='right';c.font='10px system-ui';c.fillStyle=st.getPropertyValue('--mu');c.fillText(MT.on()?'© MapTiler © OpenStreetMap contributors':'Mapa © Esri, HERE, Garmin, OpenStreetMap contributors',w-8,h-8);this.onmove&&this.onmove()}
 }
 /* ===== v2: categorías de cobertura, resumen y calidad ===== */
 let curTab='bd';
@@ -227,8 +230,8 @@ let INEI_FC=null;
 const ineiFC=()=>INEI_FC||(INEI_FC={type:'FeatureCollection',features:CPP.rows.map((r,i)=>({type:'Feature',geometry:{type:'Point',coordinates:[+r[8],+r[7]]},properties:{i,n:r[1]}}))});
 const EMPTY_FC={type:'FeatureCollection',features:[]};
 class MapG{
- constructor(cv){
-  this._cv=cv;this.host=document.createElement('div');this.host.className='glmap';cv.replaceWith(this.host);try{this._init(cv)}catch(e){try{this.host.replaceWith(cv);if(this.attr)this.attr.remove()}catch(_){}throw e}
+ constructor(cv,o){
+  this.themed=!!(o&&o.themed);this._cv=cv;this.host=document.createElement('div');this.host.className='glmap';cv.replaceWith(this.host);try{this._init(cv)}catch(e){try{this.host.replaceWith(cv);if(this.attr)this.attr.remove()}catch(_){}throw e}
  }
  _init(cv){
   this.attr=document.createElement('div');this.attr.className='attr';this.host.parentNode.appendChild(this.attr);
@@ -238,10 +241,11 @@ class MapG{
   try{m.touchZoomRotate.disableRotation();m.keyboard.disable()}catch(e){}
   this._attrTxt();
   m.on('style.load',()=>{window.__glLoaded=true;this._loaded=true;if(this._msg)this._msg.remove();this._add();this.ready=true;this._sync()});
-  m.on('error',e=>{try{window.__mgErr=String((e&&e.error&&(e.error.message||e.error.status))||'error')}catch(_){}const s=e&&e.error&&e.error.status;if(MT.on()&&(s===401||s===403)){MT.bad=true;toast('No se pudo usar MapTiler (revisa la clave o sus restricciones). Usando mapa de Esri.');Object.values(maps).forEach(x=>x.req&&x.req())}});
+  m.on('error',e=>{if(this.themed&&this._dk()&&!this.ready&&e&&e.error&&e.error.status===404){this.themed=false;this._sg=this._sig();m.setStyle(this._style(),{diff:false});return}try{window.__mgErr=String((e&&e.error&&(e.error.message||e.error.status))||'error')}catch(_){}const s=e&&e.error&&e.error.status;if(MT.on()&&(s===401||s===403)){MT.bad=true;toast('No se pudo usar MapTiler (revisa la clave o sus restricciones). Usando mapa de Esri.');Object.values(maps).forEach(x=>x.req&&x.req())}});
   m.on('idle',()=>{if(this._lblPend)this._label()});
   m.on('mousemove',e=>this.onc&&this.onc(e.lngLat.lat.toFixed(4)+', '+e.lngLat.lng.toFixed(4)));
-  m.on('click',e=>{const ids=['cov','inei'].filter(id=>m.getLayer(id)&&m.getLayoutProperty(id,'visibility')!=='none');if(!ids.length)return;
+  m.on('move',()=>this.onmove&&this.onmove());
+  m.on('click',e=>{if(this.ontap&&this.ontap(e.lngLat.lat,e.lngLat.lng))return;const ids=['cov','inei'].filter(id=>m.getLayer(id)&&m.getLayoutProperty(id,'visibility')!=='none');if(!ids.length)return;
    const f=m.queryRenderedFeatures([[e.point.x-7,e.point.y-7],[e.point.x+7,e.point.y+7]],{layers:ids})[0];if(!f)return;
    if(f.layer.id==='cov'){const p=this.cov&&this.cov[f.properties.i];if(p&&this.onhit)this.onhit(p.r)}else if(this.onfeat)this.onfeat(f.properties)});
   new ResizeObserver(()=>this.size()).observe(this.host);
@@ -249,10 +253,13 @@ class MapG{
   setTimeout(()=>{if(this._loaded||/magsa-fb/.test(window.name))return;window.name+=' magsa-fb';toClassic('sin respuesta del mapa moderno');toast('El mapa moderno no cargó; cambiando al clásico…');setTimeout(()=>location.reload(),1200)},12000);
  }
  _dk(){return document.documentElement.dataset.theme==='dark'}
- _sig(){return(MT.on()?MT.key:'e')+'|'+this.ly}
+ _sig(){return(MT.on()?MT.key:'e')+'|'+this.ly+(this.themed&&this._dk()?'|d':'')}
+ project(la,lo){return this.map.project([lo,la])}
+ unproject(x,y){const p=this.map.unproject([x,y]);return[p.lat,p.lng]}
+ zoom(){return this.map.getZoom()+1}
  _attrTxt(){this.attr.textContent=MT.on()?'© MapTiler © OpenStreetMap contributors':'© Esri, HERE, Garmin, OpenStreetMap contributors'}
  _style(){
-  if(MT.on()){const id=this.ly==='sat'?'hybrid':'streets-v2';return'https://api.maptiler.com/maps/'+id+'/style.json?key='+encodeURIComponent(MT.key)}
+  if(MT.on()){const id=this.ly==='sat'?'hybrid':this.themed&&this._dk()?'streets-v2-dark':'streets-v2';return'https://api.maptiler.com/maps/'+id+'/style.json?key='+encodeURIComponent(MT.key)}
   const E='https://server.arcgisonline.com/ArcGIS/rest/services/',t=s=>E+s+'/MapServer/tile/{z}/{y}/{x}',
    S={calles:['World_Street_Map'],sat:['World_Imagery','Reference/World_Boundaries_and_Places']}[this.ly]||['World_Street_Map'];
   return{version:8,sources:Object.fromEntries(S.map((s,i)=>['b'+i,{type:'raster',tiles:[t(s)],tileSize:256,maxzoom:this.ly==='calles'?19:18}])),layers:S.map((s,i)=>({id:'b'+i,type:'raster',source:'b'+i}))}}
@@ -279,7 +286,7 @@ class MapG{
     for(const k in f.properties){if((/^name/.test(k)||k==='n')&&typeof f.properties[k]==='string'&&nameSim(nm,f.properties[k])){found=true;break}}if(found)break}}catch(e){}
   this._lblTxt=found?null:fmtName(nm);this.dirty.mk=true;this.req()}
  _glyphs(){return MT.on()}
- _addInei(){const m=this.map;if(m.getSource('inei'))return;const b=m.getLayer('cov')?'cov':undefined,dk=false;
+ _addInei(){const m=this.map;if(m.getSource('inei'))return;const b=m.getLayer('cov')?'cov':undefined,dk=this.themed&&this._dk()&&this.ly!=='sat';
   m.addSource('inei',{type:'geojson',data:ineiFC()});
   m.addLayer({id:'inei',type:'circle',source:'inei',paint:{'circle-radius':['interpolate',['linear'],['zoom'],4,.6,8,1.6,11,3.2,14,5.5,17,8],'circle-color':dk?'#9db4d6':'#4b5d7a','circle-opacity':.8,'circle-stroke-width':['interpolate',['linear'],['zoom'],10,0,13,1],'circle-stroke-color':dk?'#0b0b0b':'#fff'}},b);
   if(this._glyphs())m.addLayer({id:'inei-l',type:'symbol',source:'inei',minzoom:12,layout:{'text-field':['get','n'],'text-font':['Noto Sans Regular'],'text-size':11,'text-offset':[0,.9],'text-anchor':'top','text-optional':true},paint:{'text-color':dk?'#e5e7eb':'#1f2937','text-halo-color':dk?'#0b0b0b':'#fff','text-halo-width':1.3}},b)}
@@ -330,7 +337,7 @@ const GLOK=(()=>{try{if(!window.maplibregl)return false;const c=document.createE
 let MOTOR='gl';try{MOTOR=localStorage.getItem('magsa-motor')||'gl'}catch(e){}if(/magsa-classic/.test(window.name))MOTOR='canvas';
 const ENGINE=GLOK&&MOTOR!=='canvas'?MapG:MapV;
 const toClassic=why=>{if(!/magsa-classic/.test(window.name))window.name+=' magsa-classic';try{localStorage.setItem('magsa-motor','canvas')}catch(e){}try{console.warn('MAGSA: motor clásico →',why)}catch(e){}};
-const mkEngine=cv=>{if(ENGINE===MapG){try{return new MapG(cv)}catch(e){toClassic(e&&e.message)}}return new MapV(cv)};
+const mkEngine=(cv,o)=>{if(ENGINE===MapG){try{return new MapG(cv,o)}catch(e){toClassic(e&&e.message)}}return new MapV(cv)};
 window.addEventListener('error',ev=>{try{if(ENGINE!==MapG||/magsa-fb2/.test(window.name)||window.__glLoaded)return;window.name+=' magsa-fb2';toClassic(ev&&ev.message);location.reload()}catch(e){}});
 function openCfg(){const ov=$('#ov');
  ov.innerHTML='<div class="dlg"><h3>Ajustes del mapa</h3><div class="fg"><label>Clave API de MapTiler<input id="cfk" value="'+esc(MT.key)+'" placeholder="(vacía = mapa de Esri)" autocomplete="off"></label><label>Motor del mapa<select id="cfm"><option value="gl">Moderno (WebGL, vectorial)</option><option value="canvas">Clásico (más compatible)</option></select></label></div><p class="pgs" style="margin-left:0">Motor activo: '+(ENGINE===MapG?'moderno (WebGL)':'clásico')+(GLOK?'':' · WebGL o MapLibre no disponible en este navegador')+'</p><p class="pgs" style="margin-left:0;font-size:11px;line-height:1.5;word-break:break-all">Diagnóstico: protocolo '+esc(location.protocol)+' · seguro '+(window.isSecureContext?'sí':'no')+' · WebGL '+(GLOK?'sí':'no')+' · compartir '+(navigator.share?'sí':'no')+' · portapapeles imagen '+(window.ClipboardItem?'sí':'no')+' · último error del mapa: '+esc(window.__mgErr||'ninguno')+'</p><div class="er"></div><div class="bt"><button class="sv">Guardar y recargar</button><button class="cn">Cancelar</button></div></div>';
@@ -430,7 +437,7 @@ if(res.length==1)pick(0,quiet)}
  M.setFilter=f=>{q.value='';near=false;sd.value=f.d||'';run();sp.value=f.p||'';run();st.value=f.t||'';run();if(so)so.value=f.o||'';quiet=true;run(true);quiet=false;info.innerHTML=HINT;$('.actbar',root).innerHTML='';M.sel=null;$('.empty',root).style.display='none';mv('l')};
  opts(sd,uniq(rows.map(r=>r.d)),'Departamento');run();return M}
 const maps={bd:viewer($('#t-bd'),bdRows,'Buscar barrio (ej. Alto Trujillo)…',true),cpp:viewer($('#t-cpp'),cppRows,'Buscar centro poblado…')};
-function show(t){if(!maps[t]&&t!=='res'&&t!=='cal')t='bd';curTab=t;document.querySelectorAll('nav button[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===t));['bd','cpp','res','cal'].forEach(k=>$('#t-'+k).classList.toggle('on',k===t));if(maps[t]){maps[t].size();maps[t].home()}else if(t==='res')renderRes();else renderCal();try{history.replaceState(null,'','#'+t)}catch(e){}}
+function show(t){const sp=String(t).split('/');t=sp[0];if(t==='fen'&&sp[1])window.__fenId=decodeURIComponent(sp[1]);if(!maps[t]&&t!=='res'&&t!=='cal'&&t!=='fen')t='bd';curTab=t;document.querySelectorAll('nav button[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===t));['bd','cpp','fen','res','cal'].forEach(k=>$('#t-'+k).classList.toggle('on',k===t));if(t==='fen'){if(window.fenShow)fenShow()}else if(maps[t]){maps[t].size();maps[t].home()}else if(t==='res')renderRes();else renderCal();try{history.replaceState(null,'','#'+t)}catch(e){}}
 document.querySelectorAll('nav button[data-t]').forEach(b=>b.onclick=()=>show(b.dataset.t));
 addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1)||'bd');
 

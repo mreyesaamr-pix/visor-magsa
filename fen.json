@@ -1,0 +1,358 @@
+{
+ "items": [
+  {
+   "id": "s01",
+   "k": "pue",
+   "s": "i",
+   "t": "Colapso del puente Quiroz",
+   "desc": "La crecida del río destruyó el puente Quiroz el 8 de diciembre. Se interrumpió el paso directo entre Suyo y la frontera con Ecuador.",
+   "via": "PE-1NL km 1136+930",
+   "dist": "SUYO",
+   "prov": "AYABACA",
+   "dep": "PIURA",
+   "la": -4.55083,
+   "lo": -80.07656,
+   "ap": true,
+   "f": "2026-12-08T02:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Lluvias inundan el centro de Piura y destruyen puente Quiroz en la frontera con Ecuador (Canal N)",
+     "u": "https://canaln.pe/actualidad/lluvias-inundan-centro-piura-y-destruyen-puente-quiroz-frontera-ecuador-n496744"
+    },
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s02",
+   "k": "pue",
+   "s": "i",
+   "t": "Pérdida total de plataforma",
+   "desc": "Pérdida total de plataforma. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1NL km 1054",
+   "dist": "TAMBO GRANDE",
+   "prov": "PIURA",
+   "dep": "PIURA",
+   "la": -4.935,
+   "lo": -80.342,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s03",
+   "k": "via",
+   "s": "r",
+   "t": "Cierre preventivo en el badén Querpón",
+   "desc": "Las lluvias superaron la capacidad de las alcantarillas del badén Querpón. Tránsito restringido de forma preventiva.",
+   "via": "PE-1NJ km 139",
+   "dist": "OLMOS",
+   "prov": "LAMBAYEQUE",
+   "dep": "LAMBAYEQUE",
+   "la": -5.93,
+   "lo": -79.86,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Lluvias en Lambayeque obligan a suspender el tránsito en un tramo de la carretera Olmos–Piura (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/26/lluvias-en-lambayeque-obligan-a-suspender-el-transito-en-un-tramo-de-la-carretera-olmospiura"
+    },
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s04",
+   "k": "inu",
+   "s": "r",
+   "t": "Desborde y activación de quebrada",
+   "desc": "Desborde y activación de quebrada. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1NR km 27+640 a 30",
+   "dist": "CHULUCANAS",
+   "prov": "MORROPON",
+   "dep": "PIURA",
+   "la": -5.097,
+   "lo": -80.161,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s05",
+   "k": "hua",
+   "s": "r",
+   "t": "Deslizamiento sobre la vía",
+   "desc": "Deslizamiento sobre la vía. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-02A km 85+900 a 86",
+   "dist": "CANCHAQUE",
+   "prov": "HUANCABAMBA",
+   "dep": "PIURA",
+   "la": -5.39634,
+   "lo": -79.60638,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s06",
+   "k": "pue",
+   "s": "r",
+   "t": "Pérdida de plataforma en varios sectores",
+   "desc": "Pérdida de plataforma en varios sectores. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-12A",
+   "dist": "PAROBAMBA",
+   "prov": "POMABAMBA",
+   "dep": "ANCASH",
+   "la": -8.69,
+   "lo": -77.43,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s07",
+   "k": "hua",
+   "s": "i",
+   "t": "Derrumbes en la vía",
+   "desc": "Derrumbes en la vía. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-5NA km 168+140",
+   "dist": "CODO DEL POZUZO",
+   "prov": "PUERTO INCA",
+   "dep": "HUANUCO",
+   "la": -9.67,
+   "lo": -75.46,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s08",
+   "k": "hua",
+   "s": "r",
+   "t": "Huaico en la vía",
+   "desc": "Huaico en la vía. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-22B km 79",
+   "dist": "SAN RAMON",
+   "prov": "CHANCHAMAYO",
+   "dep": "JUNIN",
+   "la": -11.13843,
+   "lo": -75.34342,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s09",
+   "k": "hua",
+   "s": "i",
+   "t": "Huaico y deslizamiento de lodo y piedras",
+   "desc": "Huaico y deslizamiento de lodo y piedras. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-34B km 250",
+   "dist": "OLLACHEA",
+   "prov": "CARABAYA",
+   "dep": "PUNO",
+   "la": -13.79,
+   "lo": -70.47,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s10",
+   "k": "hua",
+   "s": "i",
+   "t": "Derrumbes en Quebrada Honda",
+   "desc": "Derrumbes en Quebrada Honda. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1S km 722 a 742",
+   "dist": "ATICO",
+   "prov": "CARAVELI",
+   "dep": "AREQUIPA",
+   "la": -16.19336,
+   "lo": -73.60834,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s11",
+   "k": "hua",
+   "s": "i",
+   "t": "Derrumbes en la vía",
+   "desc": "Derrumbes en la vía. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1S km 763 a 771",
+   "dist": "OCOÑA",
+   "prov": "CAMANA",
+   "dep": "AREQUIPA",
+   "la": -16.32835,
+   "lo": -73.27538,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s12",
+   "k": "hua",
+   "s": "i",
+   "t": "Huaico en la vía",
+   "desc": "Huaico en la vía. Tránsito interrumpido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1S km 782",
+   "dist": "OCOÑA",
+   "prov": "CAMANA",
+   "dep": "AREQUIPA",
+   "la": -16.43864,
+   "lo": -73.10966,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s13",
+   "k": "hua",
+   "s": "r",
+   "t": "Activación de quebradas",
+   "desc": "Activación de quebradas. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1S km 809",
+   "dist": "MARISCAL CACERES",
+   "prov": "CAMANA",
+   "dep": "AREQUIPA",
+   "la": -16.53769,
+   "lo": -72.86141,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s14",
+   "k": "hua",
+   "s": "r",
+   "t": "Caída de rocas",
+   "desc": "Caída de rocas. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1S km 1032",
+   "dist": "COCACHACRA",
+   "prov": "ISLAY",
+   "dep": "AREQUIPA",
+   "la": -17.09,
+   "lo": -71.77,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  },
+  {
+   "id": "s15",
+   "k": "hua",
+   "s": "r",
+   "t": "Deslizamiento de lodo",
+   "desc": "Deslizamiento de lodo. Tránsito restringido según el reporte de SUTRAN del 26 de diciembre.",
+   "via": "PE-1SD km 224",
+   "dist": "PACOCHA",
+   "prov": "ILO",
+   "dep": "MOQUEGUA",
+   "la": -17.62937,
+   "lo": -71.33691,
+   "ap": true,
+   "f": "2026-12-26T00:00",
+   "act": "2026-12-26T12:00:00Z",
+   "links": [
+    {
+     "n": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño (Infobae)",
+     "u": "https://infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino"
+    }
+   ],
+   "fotos": []
+  }
+ ],
+ "updated": "2026-12-29T16:00:00Z"
+}
