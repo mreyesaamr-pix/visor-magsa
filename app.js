@@ -471,7 +471,7 @@ function edDlg(){const ov=$('#ov');const on=!!ghTok();
 async function localBoot(){
  try{const r=await fetch(GH.file+'?t='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();edits={};Object.keys(j.edits||{}).forEach(k=>{if(Array.isArray(j.edits[k])&&j.edits[k].length===17)edits[k]=j.edits[k]});dels=j.dels||{};qOk=(j.oks&&typeof j.oks==='object')?j.oks:{}}}catch(e){}
  if(ghTok()){try{const d=JSON.parse(localStorage.getItem('magsa-draft')||'null');if(d){edits=d.edits||{};dels=d.dels||{};if(d.oks)qOk=d.oks;dirty=true}}catch(e){}admin=true;DB=localDB;
-  $('#role').insertAdjacentHTML('afterend','<button id="pub" class="adm" style="border:1px solid #ffc400;background:transparent;color:#ffc400;padding:7px 14px;border-radius:8px;cursor:pointer;font:inherit"></button>');
+  $('#role').insertAdjacentHTML('afterend','<button id="pub" class="adm"></button>');
   $('#pub').onclick=async()=>{const b=$('#pub');if(!dirty)return toast('No hay cambios pendientes');b.disabled=true;toast('Publicando…');try{await publishEd();toast('Publicado. Los demás usuarios lo verán en 1–2 minutos')}catch(e){toast(e.message||'No se pudo publicar')}b.disabled=false};
   updPub()}
  $('#role').style.cursor='pointer';$('#role').onclick=()=>{if(!window.claude)edDlg()};
@@ -574,7 +574,7 @@ async function exportX(both){toast('Preparando Excel…');try{await loadX()}catc
  const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(bdAoa()),'BD');if(both)XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(cppAoa()),'CPP PERÚ');
  saveFile('VISOR_MAGSA_actualizado_'+stamp()+'.xlsx',XLSX.write(wb,{bookType:'xlsx',type:'array'}))}
 function exportCsv(){saveFile('BD_MAGSA_actualizada_'+stamp()+'.csv','\ufeff'+bdAoa().map(r=>r.map(c=>{c=c==null?'':String(c);return /[",\n;]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c}).join(',')).join('\r\n'))}
-$('#exp').onclick=e=>{e.stopPropagation();const x=$('#xm');x.innerHTML='<button data-x="xl">Excel completo (BD + CPP Perú)</button><button data-x="bx">Excel solo BD actualizada</button><button data-x="cv">CSV solo BD actualizada</button>';x.style.display=x.style.display==='block'?'none':'block'};
+$('#exp').onclick=e=>{e.stopPropagation();const x=$('#xm');x.innerHTML='<button data-x="xl">Excel completo (BD + CPP Perú)</button><button data-x="bx">Excel solo BD actualizada</button><button data-x="cv">CSV solo BD actualizada</button>';x.style.display=x.style.display==='block'?'none':'block';const q=$('#exp').getBoundingClientRect();x.style.right='auto';x.style.top=q.bottom+6+'px';x.style.left=Math.max(8,Math.min(q.left,innerWidth-x.offsetWidth-8))+'px'};
 $('#xm').onclick=e=>{const b=e.target.closest('[data-x]');if(!b)return;const k=b.dataset.x;k==='cv'?exportCsv():exportX(k==='xl')};
 document.addEventListener('click',()=>$('#xm').style.display='none');
 
