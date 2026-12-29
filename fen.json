@@ -387,7 +387,7 @@
    "lo": -81.20622,
    "ap": true,
    "f": "2026-12-29T00:00",
-   "act": "2026-12-29T16:40:00Z",
+   "act": "2026-12-29T18:43:13.617Z",
    "links": [
     {
      "n": "Lluvias en Piura: crecida de quebrada provoca el colapso de estructura del puente Pariñas (Andina)",
@@ -398,7 +398,9 @@
      "u": "https://lalupa.pe/peru/panamericana-norte-cortada-talara-quebrada-parinas-129549"
     }
    ],
-   "fotos": []
+   "fotos": [
+    "fen/s30-my920edc899.jpg"
+   ]
   },
   {
    "id": "s16",
@@ -723,5 +725,5 @@
    "fotos": []
   }
  ],
- "updated": "2026-12-29T16:40:00Z"
+ "updated": "2026-12-29T18:43:17.106Z"
 }
