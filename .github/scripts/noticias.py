@@ -1,7 +1,8 @@
 """Reúne titulares sobre el Fenómeno El Niño en el Perú y los guarda en noticias.json.
 Usa solo RSS públicos y la biblioteca estándar. Si ninguna fuente responde termina con error y no se publica nada."""
-import datetime as dt, email.utils, html, json, re, sys, time, unicodedata, urllib.parse, urllib.request
+import datetime as dt, email.utils, html, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 
 Q = ['fenómeno El Niño Perú', 'huaico Perú carretera', 'carretera bloqueada lluvias Perú', 'desborde río inundación Perú',
      'puente colapsa Perú lluvias', 'Sutran vías interrumpidas']
@@ -14,6 +15,51 @@ PE = re.compile(r'\b(peru|peruan\w*|lima|piura|tumbes|lambayeque|chiclayo|trujil
 # publicaciones de redes sociales: suelen ser repeticiones o textos cortados
 RED = re.compile(r'^(instagram|facebook|tiktok|x|x\.com|twitter|youtube|threads|reddit|linkedin)(\.com)?$')
 norm = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)).lower()
+
+
+# ---- noticias del Norte: provincia de origen según el lugar que nombra el titular ----
+# norte.json: lugar -> [[provincia, departamento]]; «?» = nombre repetido en otras zonas del país
+LUGAR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'norte.json'), encoding='utf-8'))
+DEPS = {'ancash': 'Áncash', 'la libertad': 'La Libertad', 'cajamarca': 'Cajamarca', 'lambayeque': 'Lambayeque', 'piura': 'Piura', 'tumbes': 'Tumbes'}
+QN = ['Piura lluvias', 'Piura carretera', 'Sullana OR Talara OR Paita OR Sechura lluvias', 'Ayabaca OR Huancabamba OR Morropón lluvias', 'Tumbes lluvias',
+      'Lambayeque lluvias', 'Chiclayo OR Ferreñafe OR Olmos lluvias', 'Cajamarca lluvias OR huaico', 'Jaén OR Chota OR Cutervo OR "San Ignacio" lluvias OR carretera',
+      '"La Libertad" lluvias OR huaico Perú', 'Trujillo OR Chepén OR Virú OR Otuzco OR Pataz lluvias Perú', 'Áncash lluvias OR huaico', 'Huaraz OR Chimbote OR Casma OR Huarmey lluvias']
+sin = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c))
+AFUERA = re.compile(r'\b(el salvador|honduras|guatemala|nicaragua|espana|venezuela|colombia|ecuador|bolivia|mexico|argentina|chile|cuba)\b')
+
+
+def origen(t):
+    """(provincia, departamento) del titular; provincia '' si solo nombra el departamento; None si no es del Norte."""
+    x = re.sub(r'[^A-Za-z0-9]+', ' ', sin(t)).strip()
+    if AFUERA.search(x.lower()) and not re.search(r'\bperu', x.lower()):
+        return None
+    def pos(k):  # el nombre propio debe empezar con mayúscula
+        return next((m.start() for m in re.finditer(r'\b' + k + r'\b', x.lower()) if x[m.start()].isupper() or x[m.start()].isdigit()), -1)
+    dep = {v: pos(k) for k, v in DEPS.items() if pos(k) >= 0}
+    seguro, dudoso = [], []
+    for k, v in LUGAR.items():
+        i = pos(k)
+        if i >= 0:
+            (dudoso if v[-1] == '?' else seguro).append((i, -len(k), [o for o in v if o != '?']))
+    ctx = set(dep) | {o[1] for _, _, v in seguro for o in v}
+    for l in (seguro, dudoso):
+        for _, _, v in sorted(l, key=lambda z: z[:2]):
+            v = [o for o in v if o[1] in dep] if dep else [o for o in v if l is seguro or o[1] in ctx]
+            if len(v) == 1:
+                return tuple(v[0])
+    for _, _, v in sorted(seguro, key=lambda z: z[:2]):  # «se rompe en Talara y bloquea el paso hacia Tumbes»
+        if len(v) == 1:
+            return tuple(v[0])
+    return ('', min(dep, key=dep.get)) if dep else None
+
+
+def norte(items, top=60):
+    out = []
+    for n in items:
+        o = origen(n['t'])
+        if o:
+            out.append({**n, 'p': o[0], 'dep': o[1]})
+    return out[:top]
 
 
 def parse(raw, now, days=7):
@@ -57,27 +103,38 @@ def merge(lists, top=80):
     return res[:top]
 
 
-def main(dest):
+def bajar(qs, minimo):
     now, got = dt.datetime.now(dt.timezone.utc), []
+
+    def una(x):
+        name, q, url = x
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; lector-rss)'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                l = parse(r.read(), now)
+            print(name, q, len(l))
+        except Exception as e:
+            print(name, q, 'ERROR', e)
+            l = []
+        time.sleep(1)
+        return l
     for name, base, extra in (('google', G, ' when:7d'), ('bing', B, '')):
-        for q in Q:
-            try:
-                req = urllib.request.Request(base + urllib.parse.quote(q + extra), headers={'User-Agent': 'Mozilla/5.0 (compatible; lector-rss)'})
-                with urllib.request.urlopen(req, timeout=20) as r:
-                    l = parse(r.read(), now)
-                print(name, q, len(l))
-                got.append(l)
-            except Exception as e:
-                print(name, q, 'ERROR', e)
-            time.sleep(1)
-        if sum(map(len, got)) >= 10:
+        with ThreadPoolExecutor(3) as ex:
+            got += ex.map(una, [(name, q, base + urllib.parse.quote(q + extra)) for q in qs])
+        if sum(map(len, got)) >= minimo:
             break
-    items = merge(got)
+    return got
+
+
+def main(dest):
+    pais, reg = bajar(Q, 10), bajar(QN, 5)
+    items = merge(pais)
     if not items:
         sys.exit('Ninguna fuente devolvió titulares')
+    nor = norte(merge(pais + reg, 2000))
     with open(dest, 'w', encoding='utf-8') as f:
-        json.dump({'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'items': items}, f, ensure_ascii=False, indent=1)
-    print(len(items), 'titulares')
+        json.dump({'updated': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'items': items, 'norte': nor}, f, ensure_ascii=False, indent=1)
+    print(len(items), 'titulares,', len(nor), 'del Norte')
 
 
 if __name__ == '__main__':
