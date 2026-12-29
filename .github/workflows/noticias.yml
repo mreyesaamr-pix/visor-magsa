@@ -1,0 +1,32 @@
+# Titulares para la pestaña FEN-2026. Se guardan en la rama «noticias» (un solo commit)
+# para no llenar de cambios la rama main ni volver a publicar el sitio cada vez.
+name: Noticias FEN
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/noticias.yml', '.github/scripts/noticias.py']
+permissions:
+  contents: write
+concurrency:
+  group: noticias
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir out && python3 .github/scripts/noticias.py out/noticias.json
+      - name: Guardar en la rama noticias
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b noticias
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add noticias.json
+          git commit -q -m 'Titulares FEN'
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" noticias
