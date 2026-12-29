@@ -11,6 +11,8 @@ KEY = re.compile(r'\b(nino costero|enfen|huaicos?|huaycos?|desbordes?|desborda\w
 # titulares de otros países que las búsquedas suelen traer
 OUT = re.compile(r'\b(colombia|ecuador|bolivia|chile|mexico|argentina|brasil|venezuela|espana|guayaquil|bogota|quito|cali|medellin)\b')
 PE = re.compile(r'\b(peru|peruan\w*|lima|piura|tumbes|lambayeque|chiclayo|trujillo|la libertad|ancash|cajamarca|arequipa|cusco|puno|ica|junin|huanuco|enfen|sutran|senamhi|indeci|panamericana)\b')
+# publicaciones de redes sociales: suelen ser repeticiones o textos cortados
+RED = re.compile(r'^(instagram|facebook|tiktok|x|x\.com|twitter|youtube|threads|reddit|linkedin)(\.com)?$')
 norm = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)).lower()
 
 
@@ -33,7 +35,10 @@ def parse(raw, now, days=7):
         r = re.search(r'[?&]url=([^&]+)', u)
         if 'bing.com' in u and r:
             u = urllib.parse.unquote(r.group(1))
+        s = re.sub(r'^https?://(www\.)?|/+$', '', s)
         n = norm(t)
+        if RED.match(norm(s)):
+            continue
         if not t or not re.match(r'https?://', u) or not (KEY.search(n) or 'El Niño' in t) or (OUT.search(n) and not PE.search(n)):
             continue
         if not now - dt.timedelta(days=days) <= d <= now + dt.timedelta(hours=1):
